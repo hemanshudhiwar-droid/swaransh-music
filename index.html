@@ -1,0 +1,1517 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+
+  <title>SWARANSH MUSIC | DJ & Event Production</title>
+  <meta name="description" content="SWARANSH MUSIC provides professional DJ, sound systems, lighting and event production services in Dhamtari, Chhattisgarh. Contact us for bookings.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --red: #ed171f;
+      --dark-red: #a90009;
+      --black: #080808;
+      --surface: #111111;
+      --surface2: #191919;
+      --white: #ffffff;
+      --muted: #a4a4a4;
+      --border: rgba(255,255,255,.10);
+      --max: 1180px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 85px;
+    }
+
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(var(--max), 90%);
+      margin: auto;
+    }
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .section-tag {
+      color: var(--red);
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(38px, 5vw, 58px);
+      text-transform: uppercase;
+      line-height: 1.05;
+      margin-bottom: 18px;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      max-width: 620px;
+      font-size: 14px;
+    }
+
+    .red {
+      color: var(--red);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 25px;
+      border: 1px solid var(--red);
+      background: var(--red);
+      color: white;
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: .25s;
+    }
+
+    .btn:hover {
+      background: transparent;
+      color: white;
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border-color: rgba(255,255,255,.4);
+    }
+
+    .btn-outline:hover {
+      background: white;
+      color: black;
+    }
+
+    /* NAVBAR */
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(8,8,8,.92);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand img {
+      width: 185px;
+      height: 55px;
+      object-fit: contain;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #ddd;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      transition: .2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--red);
+    }
+
+    .nav-book {
+      padding: 11px 17px;
+      background: var(--red);
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .menu-btn {
+      display: none;
+      color: white;
+      background: none;
+      border: 0;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 760px;
+      padding: 145px 0 90px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 80% 48%, rgba(237,23,31,.20), transparent 40%),
+        linear-gradient(120deg, #080808 35%, #160708 100%);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 450px;
+      height: 450px;
+      right: 5%;
+      top: 20%;
+      border: 1px solid rgba(237,23,31,.25);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 35px rgba(237,23,31,.025),
+        0 0 0 75px rgba(237,23,31,.02);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 720px;
+    }
+
+    .hero-label {
+      display: inline-block;
+      padding: 8px 14px;
+      border-left: 3px solid var(--red);
+      background: rgba(255,255,255,.06);
+      color: #ddd;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(65px, 10vw, 115px);
+      font-weight: 900;
+      line-height: .88;
+      letter-spacing: -2px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 span {
+      color: var(--red);
+      display: block;
+    }
+
+    .hero p {
+      color: #bbb;
+      max-width: 550px;
+      font-size: 15px;
+      margin: 27px 0 30px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .hero-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 35px;
+      margin-top: 65px;
+      padding-top: 25px;
+      border-top: 1px solid var(--border);
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 28px;
+    }
+
+    .hero-stat small {
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    /* ABOUT */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 65px;
+      align-items: center;
+    }
+
+    .about-visual {
+      min-height: 430px;
+      position: relative;
+      background:
+        radial-gradient(circle at 50% 40%, rgba(237,23,31,.4), transparent 45%),
+        linear-gradient(145deg,#242424,#090909);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+
+    .about-visual::before {
+      content: "SWARANSH";
+      position: absolute;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(50px,8vw,100px);
+      color: rgba(255,255,255,.05);
+      transform: rotate(-15deg);
+    }
+
+    .about-logo {
+      width: 75%;
+      position: relative;
+      z-index: 1;
+    }
+
+    .feature-list {
+      margin-top: 28px;
+      display: grid;
+      gap: 17px;
+    }
+
+    .feature {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .feature-icon {
+      color: var(--red);
+      font-size: 22px;
+      line-height: 1.4;
+    }
+
+    .feature h3 {
+      font-size: 14px;
+      margin-bottom: 3px;
+    }
+
+    .feature p {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* SERVICES */
+
+    .services {
+      background: #0e0e0e;
+    }
+
+    .section-heading {
+      margin-bottom: 45px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 35px;
+    }
+
+    .service-card {
+      background: var(--surface);
+      padding: 30px;
+      border: 1px solid var(--border);
+      transition: .3s;
+    }
+
+    .service-card:hover {
+      border-color: var(--red);
+      transform: translateY(-7px);
+    }
+
+    .service-icon {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .service-card h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 25px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* PACKAGES */
+
+    .package-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 35px;
+    }
+
+    .package-card {
+      padding: 30px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .package-card.featured {
+      border-color: var(--red);
+    }
+
+    .package-card h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 29px;
+      text-transform: uppercase;
+    }
+
+    .package-price {
+      font-size: 27px;
+      font-weight: 800;
+      margin: 12px 0;
+    }
+
+    .package-price small {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 400;
+    }
+
+    .package-card ul {
+      list-style: none;
+      margin: 20px 0 25px;
+    }
+
+    .package-card li {
+      color: #ccc;
+      font-size: 13px;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .package-card li::before {
+      content: "✓";
+      color: var(--red);
+      font-weight: 900;
+      margin-right: 10px;
+    }
+
+    .price-note {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 25px;
+      padding: 17px;
+      background: #151515;
+      border-left: 3px solid var(--red);
+    }
+
+    /* WHY US */
+
+    .why {
+      background: linear-gradient(120deg,#130607,#090909 65%);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 18px;
+      margin-top: 35px;
+    }
+
+    .why-card {
+      padding: 27px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.025);
+    }
+
+    .why-card h3 {
+      margin: 12px 0 7px;
+      font-size: 15px;
+    }
+
+    .why-card p {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* GALLERY */
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 15px;
+      margin-top: 35px;
+    }
+
+    .gallery-item {
+      min-height: 230px;
+      background:
+        radial-gradient(circle at 50% 40%,rgba(237,23,31,.45),transparent 40%),
+        linear-gradient(135deg,#272727,#0b0b0b);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: flex-end;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .gallery-item::before {
+      content: "ADD EVENT PHOTO";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%,-50%);
+      font-family: 'Barlow Condensed',sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      color: rgba(255,255,255,.2);
+      white-space: nowrap;
+    }
+
+    .gallery-item span {
+      position: relative;
+      z-index: 1;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    /* CONTACT */
+
+    .contact {
+      background: #101010;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    .contact-info {
+      display: grid;
+      gap: 22px;
+    }
+
+    .contact-item {
+      padding-bottom: 17px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .contact-item small {
+      color: var(--red);
+      display: block;
+      font-size: 10px;
+      letter-spacing: 2px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .contact-item p,
+    .contact-item a {
+      font-size: 14px;
+      color: #ddd;
+      overflow-wrap: anywhere;
+    }
+
+    .booking-form {
+      background: var(--surface);
+      padding: 30px;
+      border: 1px solid var(--border);
+    }
+
+    .booking-form h3 {
+      font-family: 'Barlow Condensed',sans-serif;
+      font-size: 30px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    .field {
+      display: grid;
+      gap: 7px;
+      margin-bottom: 15px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      color: #ccc;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 13px;
+      background: #080808;
+      border: 1px solid #333;
+      color: white;
+      outline: none;
+      font-size: 13px;
+      border-radius: 0;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--red);
+    }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 90px;
+    }
+
+    .form-message {
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 12px;
+    }
+
+    /* CTA */
+
+    .cta {
+      padding: 75px 0;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at center,rgba(237,23,31,.2),transparent 65%),
+        #0a0a0a;
+    }
+
+    .cta h2 {
+      font-family: 'Barlow Condensed',sans-serif;
+      font-size: clamp(38px,6vw,65px);
+      text-transform: uppercase;
+      line-height: 1;
+    }
+
+    .cta p {
+      color: var(--muted);
+      margin: 17px auto 25px;
+      font-size: 13px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #050505;
+      padding: 40px 0 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .footer-logo {
+      width: 170px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      color: #aaa;
+      font-size: 12px;
+    }
+
+    .footer-bottom {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+      color: #777;
+      font-size: 11px;
+    }
+
+    /* WHATSAPP FLOAT */
+
+    .whatsapp-float {
+      position: fixed;
+      z-index: 900;
+      bottom: 25px;
+      right: 25px;
+      background: #20c76a;
+      color: white;
+      padding: 13px 19px;
+      border-radius: 50px;
+      font-size: 12px;
+      font-weight: 800;
+      box-shadow: 0 5px 25px rgba(0,0,0,.4);
+      transition: .2s;
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-4px);
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:850px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        padding: 25px 5%;
+        background: #0b0b0b;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-grid,
+      .why-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+    }
+
+    @media(max-width:600px) {
+      .section {
+        padding: 70px 0;
+      }
+
+      .brand img {
+        width: 150px;
+      }
+
+      .hero {
+        min-height: 690px;
+      }
+
+      .hero h1 {
+        font-size: 70px;
+      }
+
+      .hero-bottom {
+        gap: 20px;
+      }
+
+      .service-grid,
+      .package-grid,
+      .why-grid,
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+
+      .about-visual {
+        min-height: 280px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .field.full {
+        grid-column: auto;
+      }
+
+      .booking-form {
+        padding: 20px;
+      }
+
+      .whatsapp-float {
+        bottom: 15px;
+        right: 15px;
+      }
+
+      .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      *,*::before,*::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <header>
+    <nav class="container">
+      <a href="#home" class="brand">
+        <img src="assets/logo.webp" alt="SWARANSH MUSIC logo">
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a class="nav-book" href="#contact">BOOK NOW ↗</a>
+
+      <button class="menu-btn" id="menuBtn"
+        aria-label="Toggle navigation" aria-expanded="false"
+        aria-controls="navLinks">☰</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+
+          <div class="hero-label">
+            SOUND • LIGHTS • EVENT PRODUCTION
+          </div>
+
+          <h1>
+            FEEL THE
+            <span>BEAT.</span>
+            LIVE THE
+            <span>MOMENT.</span>
+          </h1>
+
+          <p>
+            Professional DJ, sound system and lighting solutions
+            for weddings, barat processions, festivals and
+            unforgettable live events.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#contact" class="btn">BOOK YOUR EVENT ↗</a>
+            <a href="#services" class="btn btn-outline">EXPLORE SERVICES</a>
+          </div>
+
+          <div class="hero-bottom">
+            <div class="hero-stat">
+              <strong>DJ + SOUND</strong>
+              <small>Professional audio</small>
+            </div>
+            <div class="hero-stat">
+              <strong>LIGHTING</strong>
+              <small>Stage production</small>
+            </div>
+            <div class="hero-stat">
+              <strong>EVENTS</strong>
+              <small>Multiple occasions</small>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+
+        <div class="about-visual">
+          <img class="about-logo"
+            src="assets/logo.webp"
+            alt="SWARANSH MUSIC brand logo">
+        </div>
+
+        <div>
+          <div class="section-tag">WHO WE ARE</div>
+          <h2 class="section-title">
+            WE MAKE YOUR
+            <span class="red">EVENT LOUDER.</span>
+          </h2>
+
+          <p class="section-desc">
+            SWARANSH MUSIC is a DJ and event production service
+            based in Moharenga, near Nayapara (Rajim),
+            District Dhamtari, Chhattisgarh.
+          </p>
+
+          <p class="section-desc" style="margin-top:15px">
+            Founded by Dikesh Sahu (DJ VICKY) and Shubham Sahu,
+            we provide sound, DJ and lighting solutions for
+            weddings, roadshows, cultural festivals and live
+            stage events.
+          </p>
+
+          <div class="feature-list">
+
+            <div class="feature">
+              <div class="feature-icon">✦</div>
+              <div>
+                <h3>DEV AUDIO PROFESSIONAL</h3>
+                <p>Original sound equipment as specified by our team.</p>
+              </div>
+            </div>
+
+            <div class="feature">
+              <div class="feature-icon">✦</div>
+              <div>
+                <h3>LIVE DJ MIXING</h3>
+                <p>Chhattisgarhi, Bollywood, EDM and Dhumal beats.</p>
+              </div>
+            </div>
+
+            <div class="feature">
+              <div class="feature-icon">✦</div>
+              <div>
+                <h3>EVENT PRODUCTION</h3>
+                <p>Sound, stage lighting and power backup options.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+
+    <section class="section services" id="services">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-tag">WHAT WE OFFER</div>
+          <h2 class="section-title">
+            OUR <span class="red">SERVICES</span>
+          </h2>
+          <p class="section-desc">
+            Complete sound and entertainment solutions
+            for different types of events.
+          </p>
+        </div>
+
+        <div class="service-grid">
+
+          <article class="service-card">
+            <div class="service-icon">🔊</div>
+            <h3>Professional Sound</h3>
+            <p>DEV AUDIO PROFESSIONAL line array tops,
+              subwoofers and audio systems.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🎧</div>
+            <h3>DJ & Mixing</h3>
+            <p>DJ console, live mixing and event-ready
+              music collections.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">💡</div>
+            <h3>Stage Lighting</h3>
+            <p>LED Par Cans, Sharpy lights, spotlights
+              and lighting rigs.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🎤</div>
+            <h3>Microphones</h3>
+            <p>Wireless microphones and audio
+              equipment for events.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🏗️</div>
+            <h3>Stage & Truss</h3>
+            <p>Stage truss structures and lighting
+              arrangements.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">⚡</div>
+            <h3>Power Backup</h3>
+            <p>Silent generator arrangements for
+              uninterrupted event operation.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKAGES -->
+
+    <section class="section" id="packages">
+      <div class="container">
+
+        <div class="section-tag">RENTAL PACKAGES</div>
+        <h2 class="section-title">
+          CHOOSE YOUR <span class="red">SETUP</span>
+        </h2>
+        <p class="section-desc">
+          Equipment rental reference prices. Contact us
+          for a quote based on your event requirements.
+        </p>
+
+        <div class="package-grid">
+
+          <article class="package-card">
+            <h3>Basic PA Setup</h3>
+            <div class="package-price">
+              ₹4,000–₹5,000
+              <small>/ day</small>
+            </div>
+            <ul>
+              <li>2 Powered Tops</li>
+              <li>1 Small Mixer</li>
+              <li>2 Wireless Microphones</li>
+              <li>Microphone Stands</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">ENQUIRE NOW ↗</a>
+          </article>
+
+          <article class="package-card featured">
+            <h3>Mid-Size DJ Setup</h3>
+            <div class="package-price">
+              ₹6,000–₹10,000
+              <small>/ day</small>
+            </div>
+            <ul>
+              <li>2 Tops</li>
+              <li>2 Subwoofers</li>
+              <li>Mixer</li>
+              <li>Wireless Microphones</li>
+            </ul>
+            <a href="#contact" class="btn">ENQUIRE NOW ↗</a>
+          </article>
+
+          <article class="package-card">
+            <h3>Large Event Setup</h3>
+            <div class="package-price">
+              ₹10,000–₹20,000
+              <small>/ day</small>
+            </div>
+            <ul>
+              <li>4 Line Array Tops</li>
+              <li>2 Subwoofers</li>
+              <li>Analog Mixer</li>
+              <li>Large Event Configuration</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">ENQUIRE NOW ↗</a>
+          </article>
+
+          <article class="package-card">
+            <h3>Concert Setup</h3>
+            <div class="package-price">
+              ₹25,000–₹40,000+
+              <small>/ day</small>
+            </div>
+            <ul>
+              <li>8 Line Array Tops</li>
+              <li>4 Subwoofers</li>
+              <li>Stage Monitors</li>
+              <li>32-Channel Analog Console</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">ENQUIRE NOW ↗</a>
+          </article>
+
+        </div>
+
+        <div class="price-note">
+          <strong>Pricing clarification:</strong>
+          These are rental-rate references supplied in the
+          business document. The document separately lists
+          ₹8,000 as the starting price. Confirm the applicable
+          package price before publishing. Transportation,
+          generator power and operator charges may be extra.
+          Final rates depend on event requirements.
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WHY US -->
+
+    <section class="section why">
+      <div class="container">
+
+        <div class="section-tag">THE SWARANSH DIFFERENCE</div>
+        <h2 class="section-title">
+          WHY CHOOSE <span class="red">US?</span>
+        </h2>
+
+        <div class="why-grid">
+
+          <article class="why-card">
+            <div class="red">01 / SOUND</div>
+            <h3>Professional Audio</h3>
+            <p>DEV AUDIO PROFESSIONAL equipment
+              for event sound solutions.</p>
+          </article>
+
+          <article class="why-card">
+            <div class="red">02 / MUSIC</div>
+            <h3>Multiple Music Genres</h3>
+            <p>Chhattisgarhi, Bollywood, EDM,
+              Punjabi and Dhumal music.</p>
+          </article>
+
+          <article class="why-card">
+            <div class="red">03 / LIGHTS</div>
+            <h3>Lighting Solutions</h3>
+            <p>Lighting and truss options for
+              different event requirements.</p>
+          </article>
+
+          <article class="why-card">
+            <div class="red">04 / EVENTS</div>
+            <h3>Different Occasions</h3>
+            <p>Weddings, barat, DJ nights,
+              roadshows and festivals.</p>
+          </article>
+
+          <article class="why-card">
+            <div class="red">05 / TEAM</div>
+            <h3>Dedicated Team</h3>
+            <p>Led by Dikesh Sahu and
+              Shubham Sahu.</p>
+          </article>
+
+          <article class="why-card">
+            <div class="red">06 / CUSTOM</div>
+            <h3>Flexible Setups</h3>
+            <p>Event configurations based on
+              your requirements and budget.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+
+    <section class="section" id="gallery">
+      <div class="container">
+
+        <div class="section-tag">OUR WORK</div>
+        <h2 class="section-title">
+          EVENT <span class="red">GALLERY</span>
+        </h2>
+
+        <p class="section-desc">
+          A place to showcase real SWARANSH MUSIC
+          performances, sound systems and event setups.
+        </p>
+
+        <div class="gallery">
+
+          <div class="gallery-item">
+            <span>Wedding & Barat</span>
+          </div>
+
+          <div class="gallery-item">
+            <span>DJ Night</span>
+          </div>
+
+          <div class="gallery-item">
+            <span>Sound System</span>
+          </div>
+
+          <div class="gallery-item">
+            <span>Stage Lighting</span>
+          </div>
+
+          <div class="gallery-item">
+            <span>Live Events</span>
+          </div>
+
+          <div class="gallery-item">
+            <span>Festival Setup</span>
+          </div>
+
+        </div>
+
+        <p class="price-note">
+          Gallery spaces are placeholders. Replace them with
+          actual photos and videos from the SWARANSH MUSIC team.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- CONTACT / BOOKING -->
+
+    <section class="section contact" id="contact">
+      <div class="container">
+
+        <div class="section-tag">LET'S CONNECT</div>
+        <h2 class="section-title">
+          BOOK YOUR <span class="red">EVENT</span>
+        </h2>
+        <p class="section-desc">
+          Tell us about your event. Our team can discuss
+          the setup, availability and pricing with you.
+        </p>
+
+        <div class="contact-grid">
+
+          <div class="contact-info">
+
+            <div class="contact-item">
+              <small>PHONE / WHATSAPP</small>
+              <p>
+                <a href="tel:+919201978854">+91 92019 78854</a><br>
+                <a href="tel:+916261332084">+91 62613 32084</a>
+              </p>
+            </div>
+
+            <div class="contact-item">
+              <small>EMAIL</small>
+              <p>
+                <a href="mailto:swaranshmusic0@gmail.com">
+                  swaranshmusic0@gmail.com
+                </a>
+              </p>
+            </div>
+
+            <div class="contact-item">
+              <small>INSTAGRAM</small>
+              <p>
+                <a href="https://instagram.com/swaransh_music_0"
+                   target="_blank" rel="noopener noreferrer">
+                  @swaransh_music_0 ↗
+                </a><br>
+                <a href="https://instagram.com/vicky.wav"
+                   target="_blank" rel="noopener noreferrer">
+                  @vicky.wav ↗
+                </a>
+              </p>
+            </div>
+
+            <div class="contact-item">
+              <small>LOCATION</small>
+              <p>
+                Moharenga, Near Nayapara (Rajim),<br>
+                District Dhamtari, Chhattisgarh 492109.
+              </p>
+            </div>
+
+          </div>
+
+          <form class="booking-form" id="bookingForm">
+
+            <h3>EVENT ENQUIRY FORM</h3>
+
+            <div class="form-grid">
+
+              <div class="field">
+                <label for="customerName">Your Name *</label>
+                <input id="customerName" type="text"
+                  placeholder="Enter your name" required>
+              </div>
+
+              <div class="field">
+                <label for="customerPhone">Phone Number *</label>
+                <input id="customerPhone" type="tel"
+                  placeholder="10-digit mobile number"
+                  pattern="[0-9]{10}" maxlength="10" required>
+              </div>
+
+              <div class="field">
+                <label for="eventType">Event Type *</label>
+                <select id="eventType" required>
+                  <option value="">Select event</option>
+                  <option>Wedding</option>
+                  <option>Barat</option>
+                  <option>DJ Night</option>
+                  <option>Roadshow</option>
+                  <option>Festival</option>
+                  <option>Live Stage Show</option>
+                  <option>Other</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="eventDate">Event Date *</label>
+                <input id="eventDate" type="date" required>
+              </div>
+
+              <div class="field">
+                <label for="eventLocation">Event Location *</label>
+                <input id="eventLocation" type="text"
+                  placeholder="City / Village" required>
+              </div>
+
+              <div class="field">
+                <label for="eventPackage">Required Setup</label>
+                <select id="eventPackage">
+                  <option value="">Not decided</option>
+                  <option>Basic PA</option>
+                  <option>Mid-Size DJ</option>
+                  <option>Large Event</option>
+                  <option>Concert Setup</option>
+                  <option>Custom Setup</option>
+                </select>
+              </div>
+
+              <div class="field full">
+                <label for="eventMessage">Additional Details</label>
+                <textarea id="eventMessage"
+                  placeholder="Tell us about your event..."></textarea>
+              </div>
+
+              <div class="field full">
+                <button type="submit" class="btn">
+                  SEND BOOKING ENQUIRY ↗
+                </button>
+              </div>
+
+            </div>
+
+            <p class="form-message">
+              This form opens WhatsApp with your enquiry.
+              Your booking is not confirmed until the team
+              contacts you.
+            </p>
+
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+
+    <section class="cta">
+      <div class="container">
+        <h2>
+          YOUR EVENT.<br>
+          <span class="red">OUR SOUND.</span>
+        </h2>
+        <p>Make every celebration a memorable experience.</p>
+        <a href="#contact" class="btn">LET'S PLAN YOUR EVENT ↗</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="container">
+
+      <div class="footer-top">
+
+        <img src="assets/logo.webp"
+          class="footer-logo" alt="SWARANSH MUSIC">
+
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#packages">Packages</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> SWARANSH MUSIC. All rights reserved.</p>
+        <p>Designed with passion for music.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+
+  <a class="whatsapp-float"
+    href="https://wa.me/919201978854?text=Hello%20SWARANSH%20MUSIC%2C%20I%20want%20to%20enquire%20about%20an%20event."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contact SWARANSH MUSIC on WhatsApp">
+    WhatsApp ↗
+  </a>
+
+  <script>
+    // MOBILE NAVIGATION
+
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("active");
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      menuBtn.textContent = isOpen ? "✕" : "☰";
+    });
+
+    // CLOSE MOBILE MENU AFTER CLICK
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.textContent = "☰";
+      });
+    });
+
+    // CURRENT YEAR
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    // PREVENT PAST EVENT DATES
+
+    const eventDate = document.getElementById("eventDate");
+
+    const today = new Date();
+    const localToday = [
+      today.getFullYear(),
+      String(today.getMonth() + 1).padStart(2, "0"),
+      String(today.getDate()).padStart(2, "0")
+    ].join("-");
+
+    eventDate.min = localToday;
+
+    // WHATSAPP BOOKING ENQUIRY
+
+    const bookingForm = document.getElementById("bookingForm");
+
+    bookingForm.addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      if (!bookingForm.reportValidity()) return;
+
+      const name =
+        document.getElementById("customerName").value.trim();
+
+      const phone =
+        document.getElementById("customerPhone").value.trim();
+
+      const type =
+        document.getElementById("eventType").value;
+
+      const date =
+        document.getElementById("eventDate").value;
+
+      const location =
+        document.getElementById("eventLocation").value.trim();
+
+      const packageType =
+        document.getElementById("eventPackage").value || "Not decided";
+
+      const message =
+        document.getElementById("eventMessage").value.trim() || "None";
+
+      const whatsappMessage =
+`Hello SWARANSH MUSIC!
+
+I want to enquire about an event.
+
+Name: ${name}
+Phone: ${phone}
+Event Type: ${type}
+Event Date: ${date}
+Event Location: ${location}
+Required Setup: ${packageType}
+Additional Details: ${message}
+
+Please share availability and pricing.
+
+Thank you!`;
+
+      const whatsappURL =
+        "https://wa.me/919201978854?text=" +
+        encodeURIComponent(whatsappMessage);
+
+      window.open(whatsappURL, "_blank", "noopener,noreferrer");
+    });
+  </script>
+
+</body>
+</html>
